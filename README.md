@@ -1,5 +1,6 @@
 # WeavScope MCP Docs Server
 
+[![MCPize](https://mcpize.com/badge/@mmycin/weavscope-docs)](https://mcpize.com/mcp/weavscope-docs)
 [![MCPize](https://mcpize.com/badge/@mcpize/mcpize?type=hosted)](https://mcpize.com)
 
 MCP documentation server built with [FastMCP 2.0](https://gofastmcp.com) for [WeavScope](https://github.com/mycin/weavscope) - a clean, multi-tenant wrapper for Weaviate.
@@ -24,6 +25,16 @@ make run        # Start server
 ```
 
 Server runs at `http://localhost:8080/mcp`
+
+## Connect via MCPize
+
+Use this MCP server instantly with no local installation:
+
+```bash
+npx -y mcpize connect @mmycin/weavscope-docs --client claude
+```
+
+Or connect at: **https://mcpize.com/mcp/weavscope-docs**
 
 ## Available Tools
 
